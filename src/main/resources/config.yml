@@ -1,0 +1,26 @@
+# LegacyJSWelcome
+# Plugin gratuito da LegacyJS
+
+settings:
+  join-message-enabled: true
+  quit-message-enabled: true
+  title-enabled: true
+  sound-enabled: true
+
+messages:
+  join: "&8[&a+&8] &f%player% &7entrou no servidor!"
+  quit: "&8[&c-&8] &f%player% &7saiu do servidor!"
+  reload: "&aConfiguração recarregada com sucesso!"
+  no-permission: "&cVocê não tem permissão para usar este comando."
+
+title:
+  main: "&b&lBEM-VINDO"
+  subtitle: "&f%player%, seja bem-vindo ao servidor!"
+  fade-in: 10
+  stay: 50
+  fade-out: 20
+
+sound:
+  name: "ENTITY_PLAYER_LEVELUP"
+  volume: 1.0
+  pitch: 1.0

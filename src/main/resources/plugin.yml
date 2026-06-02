@@ -1,0 +1,17 @@
+name: LegacyJSWelcome
+version: 1.0.0
+main: br.com.legacyjs.welcome.LegacyJSWelcome
+api-version: '1.21'
+author: LegacyJS
+description: Plugin de boas-vindas gratuito da LegacyJS
+
+commands:
+  legacywelcome:
+    description: Comando principal do LegacyJSWelcome
+    usage: /legacywelcome reload
+    aliases: [lwelcome, ljwelcome]
+
+permissions:
+  legacywelcome.admin:
+    description: Permite usar /legacywelcome reload
+    default: op
